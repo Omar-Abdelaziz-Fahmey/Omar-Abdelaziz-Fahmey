@@ -1,62 +1,186 @@
-# Hi there, I'm Omar Abdelaziz Fahmy! 👋
+Got you, Omar. I’ll build a **professional, clean, recruiter-friendly GitHub Profile README** based fully on your CV content  and styled exactly like top QA/Automation engineers.
 
-**Software Testing Engineer | QA & Test Automation**
-
-I am a skilled Quality Assurance Engineer based in **Alexandria, Egypt**. I specialize in building scalable test automation frameworks and ensuring software quality through rigorous manual, API, and end-to-end testing. Currently, I am expanding my expertise in the **Information Technology Institute (ITI)** Intensive Training Program.
-
-- 🔭 I’m currently working on **Test Automation using Selenium, TestNG, and Maven**.
-- 👯 I’m looking to collaborate on **Open Source QA tools and Test Automation Frameworks**.
-- 🛠️ Key Skills: **Java, Python, Selenium, Rest Assured, CI/CD**.
-- 📫 Reach me at: **omar.abdelaziz.fahmy@outlook.com**
+Below is the **final polished README.md** — just copy & paste it into your GitHub profile repo:
 
 ---
 
-### 🛠️ Technical Stack
+# 🧑‍💻 Omar Abdelaziz Fahmy
 
-| Category | Technologies |
-| :--- | :--- |
-| **Programming Languages** | Java, Python, C++, C |
-| **Web Automation** | Selenium WebDriver, Cucumber BDD, TestNG, POM Design Pattern |
-| **API Testing** | Rest Assured, Postman |
-| **Build & CI/CD** | Maven, Jenkins, GitHub Actions |
-| **Version Control** | Git, GitHub, SourceTree |
-| **Databases** | SQL, Microsoft SQL Server |
-| **Reporting** | Allure Reporting, Log4j |
+### **Software Testing Engineer | QA & Automation | API & Web Testing**
+
+📍 Alexandria, Egypt
+📧 **[omar.abdelaziz.fahmy@outlook.com](mailto:omar.abdelaziz.fahmy@outlook.com)**
+🔗 **LinkedIn:** linkedin.com/in/omar-abdelaziz-fahmey
+🔗 **GitHub:** github.com/Omar-Abdelaziz-Fahmey
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 About Me
 
-#### 🛒 **E-commerce Web Automation Testing**
-* **Tech:** Selenium, TestNG, Page Object Model (POM), CI/CD.
-* **Description:** Designed a scalable POM framework supporting Data-Driven Testing (DDT). Implemented end-to-end scenarios (Registration to Checkout) and integrated a CI/CD pipeline for automated execution.
-* [View Repository](./Automation-Exercise-Final-Project)
+I’m a **QA & Test Automation Engineer** skilled in designing and executing manual & automated test solutions across web, mobile, and API systems. I build scalable automation frameworks and work with modern QA tools including **Selenium, TestNG, Maven, Postman, Rest Assured, and Allure**.
 
-#### 📋 **Trello API Automation**
-* **Tech:** REST-assured, Cucumber (BDD), Java.
-* **Description:** Developed BDD test scenarios using Gherkin syntax and automated CRUD operations for Trello boards, lists, and cards. Generated detailed reports using Cucumber HTML/JSON.
-
-#### 🚗 **ADAS & Embedded Systems**
-* **Tech:** Embedded C, Python, CAPL.
-* **Description:** Worked on Adaptive Cruise Control and Lane Keeping Assistance systems. Enhanced testing processes by authoring Python scripts for CAPL automation.
+I enjoy solving complex problems, improving product quality, and collaborating with development teams in Agile environments. Always learning — always testing.
 
 ---
 
-### 💼 Experience Highlights
+## 🛠️ Technical Skills
 
-* **Software Testing Trainee** @ Information Technology Institute (ITI) *(Present)*
-* **Coding Trainer (AI Models)** @ Outlier *(June 2024 - Present)*
-* **Software Tester Intern** @ Arabic Localizer *(Aug 2024 - Oct 2024)*
-* **Embedded Software Testing Intern** @ APPRAID TECH *(May 2024 - June 2024)*
+### **Core Knowledge**
+
+* OOP · Data Structures & Algorithms
+* SDLC · STLC · Agile Methodology
+* Problem Solving & Debugging
+* Linux (basics)
+
+### **Testing Skills**
+
+* **Manual:** Test Cases · Bug Reporting · Test Plans · Test Scenarios · Summary Reports
+* **Automation:** Selenium · TestNG · Maven · Log4j · Allure · Cucumber · Design Patterns
+* **API Testing:** Postman · Rest Assured
+
+### **Tools & Technologies**
+
+* **Management:** Trello · Excel · Google Sheets
+* **Version Control:** Git · GitHub · SourceTree
+* **CI/CD:** Jenkins · GitHub Actions
+* **Databases:** SQL · MS SQL Server · MS Access
+* **Web Tech:** HTML · CSS · JavaScript (Basics)
+
+### **Programming**
+
+C++ · C · Java · Python
 
 ---
 
-### 🎓 Education & Certifications
+## 📚 Education
 
-* **B.Sc. Communications and Electronics Engineering** - Alexandria University.
-* **Certifications:** Data Structures and Algorithms (UCSD), CCNA v7 (NTI).
+**B.Sc. in Communications & Electronics Engineering**
+Alexandria University (2017–2022)
+🎓 Graduation Project: **VANET System for Modern Cars** — *Grade: Excellent*
 
 ---
-<p align="left">
-<a href="https://linkedin.com/in/omar-abdelaziz-fahmey" target="blank"><img align="center" src="https://img.shields.io/badge/-Omar%20Abdelaziz%20Fahmy-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://linkedin.com/in/omar-abdelaziz-fahmey" alt="Omar Abdelaziz Fahmy" height="25" /></a>
-</p>
+
+## 💼 Experience
+
+### **Software Testing Trainee — ITI (Intensive Program)**
+
+**Jul 2025 – Present | Alexandria**
+
+* Training in SQL, Linux, OOP (C++), OS, and professional soft skills.
+* Gained strong experience in Manual Testing, API Testing (Postman/Rest Assured), and Automation Testing (Selenium/TestNG/Maven).
+* Worked in collaborative test design, defect tracking, and reporting.
+
+---
+
+### **Coding Trainer – AI Model Development | Outlier**
+
+**June 2024 – Present**
+
+* Trained generative AI models using Python, Java, and C++.
+* Created and reviewed advanced coding prompts to evaluate AI output quality.
+
+---
+
+### **Software Tester Engineer Intern — Arabic Localizer**
+
+**Aug 2024 – Oct 2024 | Alexandria**
+
+* Performed manual testing, defect reporting, and test documentation.
+
+---
+
+### **Embedded Software Testing Intern — APPRaid Tech**
+
+**May 2024 – June 2024 | Smart Village**
+
+* Supported automotive software testing and automated workflow improvement using Python for CAPL scripts.
+
+---
+
+### **Automotive Embedded Software Trainee — NTI**
+
+**Oct 2023 – Jan 2024 | Smart Village**
+
+* Developed embedded C applications for ATMEGA32 & STM32F401.
+* Built an **Auto Parking Car** system.
+* Contributed to ADAS features: ACC, Emergency Brake, Lane Keeping Assistance.
+
+---
+
+## 🔥 Highlighted Projects
+
+### 🔹 **E-commerce Web Automation Framework**
+
+Selenium · TestNG · POM · DDT · CI/CD
+
+* Full end-to-end automation suite (login, registration, cart, checkout).
+* CI/CD integration for automated pipeline execution.
+  **Repo:** `/Automation-Exercise-Final-Project`
+
+---
+
+### 🔹 **Trello API Testing – BDD Framework**
+
+REST-assured · Cucumber · Gherkin
+
+* CRUD operations automation for boards, lists & cards.
+* Integrated Cucumber HTML + JSON reporting.
+
+---
+
+### 🔹 **Manual Testing – Banking, E-commerce, Government Systems**
+
+Guru99 Systems
+
+* Wrote **290+ test cases** and **140+ SIQ questionnaires**.
+* Delivered a full documentation report.
+  **Report:** `/Guru99-Final-Project`
+
+---
+
+### 🔹 **Automotive & Embedded Projects**
+
+* Auto Parking Car (Embedded C)
+* ADAS Final Project (ACC, AEB, LKA)
+* VANET System for Modern Cars (Graduation Project)
+
+---
+
+## 🏅 Certifications & Courses
+
+* **Data Structures & Algorithms — UC San Diego**
+* **CCNA v7 — NTI**
+* **Rest Assured API Testing – Rahul Shetty**
+* **Mastering Selenium with Java – Ahmed Ashraf**
+* **Embedded Systems Diploma – IMT**
+
+---
+
+## 🤝 Volunteering
+
+* Participant — **Testination (ITI)**
+* Co-organizer — **EED Society (2019–2021)**
+* Volunteer — **Resala Charity Organization**
+
+---
+
+## 💬 Languages
+
+* **Arabic:** Native
+* **English:** Very Good
+
+---
+
+## 📫 Let's Connect
+
+I’m open to collaboration, QA projects, automation challenges, and tech discussions.
+
+➡️ **Reach out anytime!**
+
+---
+
+If you'd like, I can also:
+✅ Add GitHub stats cards
+✅ Add badges (tools, languages, frameworks)
+✅ Add animated headers or logos
+Just tell me the style you prefer.
