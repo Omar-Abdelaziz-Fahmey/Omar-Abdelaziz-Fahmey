@@ -1,7 +1,3 @@
-Got you, Omar. I’ll build a **professional, clean, recruiter-friendly GitHub Profile README** based fully on your CV content  and styled exactly like top QA/Automation engineers.
-
-Below is the **final polished README.md** — just copy & paste it into your GitHub profile repo:
-
 ---
 
 # 🧑‍💻 Omar Abdelaziz Fahmy
